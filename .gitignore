@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.conda/
+
+# Streamlit
+.streamlit/
+
+# NLTK data (already installed locally)
+nltk_data/
+
+# OS
+.DS_Store
+Thumbs.db
