@@ -72,15 +72,23 @@ cd customer-complaint-classifier
 
 ### 2️⃣ Install dependencies
 
--pip install -r requirements.txt
+```bash
+pip install -r requirements.txt
+```
 
 ### 3️⃣ Download nltk
 
+```bash
 -import nltk
 -nltk.download('wordnet')
 -nltk.download('omw-1.4')
+```
 
 ### 4️⃣ Run the Streamlit
+
+```bash
+-pip install streamlit
+```
 
 ## 📁 Project Structure
 
